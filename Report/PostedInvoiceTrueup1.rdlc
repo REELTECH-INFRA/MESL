@@ -1,0 +1,176 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="DeclaredCapacityMW_SalesInvoiceHeader">
+          <DataField>DeclaredCapacityMW_SalesInvoiceHeader</DataField>
+        </Field>
+        <Field Name="DeclaredCapacityMW_SalesInvoiceHeaderFormat">
+          <DataField>DeclaredCapacityMW_SalesInvoiceHeaderFormat</DataField>
+        </Field>
+        <Field Name="DeclaredCapacityMWh_SalesInvoiceHeader">
+          <DataField>DeclaredCapacityMWh_SalesInvoiceHeader</DataField>
+        </Field>
+        <Field Name="DeclaredCapacityMWh_SalesInvoiceHeaderFormat">
+          <DataField>DeclaredCapacityMWh_SalesInvoiceHeaderFormat</DataField>
+        </Field>
+        <Field Name="EnergyGenerationMWh_SalesInvoiceHeader">
+          <DataField>EnergyGenerationMWh_SalesInvoiceHeader</DataField>
+        </Field>
+        <Field Name="EnergyGenerationMWh_SalesInvoiceHeaderFormat">
+          <DataField>EnergyGenerationMWh_SalesInvoiceHeaderFormat</DataField>
+        </Field>
+        <Field Name="EnergyImportMWh_SalesInvoiceHeader">
+          <DataField>EnergyImportMWh_SalesInvoiceHeader</DataField>
+        </Field>
+        <Field Name="EnergyImportMWh_SalesInvoiceHeaderFormat">
+          <DataField>EnergyImportMWh_SalesInvoiceHeaderFormat</DataField>
+        </Field>
+        <Field Name="TransmissionLossFactor_SalesInvoiceHeader">
+          <DataField>TransmissionLossFactor_SalesInvoiceHeader</DataField>
+        </Field>
+        <Field Name="TransmissionLossFactor_SalesInvoiceHeaderFormat">
+          <DataField>TransmissionLossFactor_SalesInvoiceHeaderFormat</DataField>
+        </Field>
+        <Field Name="EnergyConsumptionKWh_SalesInvoiceHeader">
+          <DataField>EnergyConsumptionKWh_SalesInvoiceHeader</DataField>
+        </Field>
+        <Field Name="EnergyConsumptionKWh_SalesInvoiceHeaderFormat">
+          <DataField>EnergyConsumptionKWh_SalesInvoiceHeaderFormat</DataField>
+        </Field>
+        <Field Name="EnergyConsumptionMWh_SalesInvoiceHeader">
+          <DataField>EnergyConsumptionMWh_SalesInvoiceHeader</DataField>
+        </Field>
+        <Field Name="EnergyConsumptionMWh_SalesInvoiceHeaderFormat">
+          <DataField>EnergyConsumptionMWh_SalesInvoiceHeaderFormat</DataField>
+        </Field>
+        <Field Name="ContractedCapacityMW_SalesInvoiceHeader">
+          <DataField>ContractedCapacityMW_SalesInvoiceHeader</DataField>
+        </Field>
+        <Field Name="ContractedCapacityMW_SalesInvoiceHeaderFormat">
+          <DataField>ContractedCapacityMW_SalesInvoiceHeaderFormat</DataField>
+        </Field>
+        <Field Name="ContractedCapacityMWh_SalesInvoiceHeader">
+          <DataField>ContractedCapacityMWh_SalesInvoiceHeader</DataField>
+        </Field>
+        <Field Name="ContractedCapacityMWh_SalesInvoiceHeaderFormat">
+          <DataField>ContractedCapacityMWh_SalesInvoiceHeaderFormat</DataField>
+        </Field>
+        <Field Name="UnutilisedEnergyMWh_SalesInvoiceHeader">
+          <DataField>UnutilisedEnergyMWh_SalesInvoiceHeader</DataField>
+        </Field>
+        <Field Name="UnutilisedEnergyMWh_SalesInvoiceHeaderFormat">
+          <DataField>UnutilisedEnergyMWh_SalesInvoiceHeaderFormat</DataField>
+        </Field>
+        <Field Name="No_SalesInvoiceHeader">
+          <DataField>No_SalesInvoiceHeader</DataField>
+        </Field>
+        <Field Name="BilltoCustomerNo_SalesInvoiceHeader">
+          <DataField>BilltoCustomerNo_SalesInvoiceHeader</DataField>
+        </Field>
+        <Field Name="BilltoName_SalesInvoiceHeader">
+          <DataField>BilltoName_SalesInvoiceHeader</DataField>
+        </Field>
+        <Field Name="BilltoName2_SalesInvoiceHeader">
+          <DataField>BilltoName2_SalesInvoiceHeader</DataField>
+        </Field>
+        <Field Name="BilltoAddress_SalesInvoiceHeader">
+          <DataField>BilltoAddress_SalesInvoiceHeader</DataField>
+        </Field>
+        <Field Name="BilltoAddress2_SalesInvoiceHeader">
+          <DataField>BilltoAddress2_SalesInvoiceHeader</DataField>
+        </Field>
+        <Field Name="BilltoCity_SalesInvoiceHeader">
+          <DataField>BilltoCity_SalesInvoiceHeader</DataField>
+        </Field>
+        <Field Name="BilltoContact_SalesInvoiceHeader">
+          <DataField>BilltoContact_SalesInvoiceHeader</DataField>
+        </Field>
+        <Field Name="Amount_SalesInvoiceLine">
+          <DataField>Amount_SalesInvoiceLine</DataField>
+        </Field>
+        <Field Name="Amount_SalesInvoiceLineFormat">
+          <DataField>Amount_SalesInvoiceLineFormat</DataField>
+        </Field>
+        <Field Name="Quantity_SalesInvoiceLine">
+          <DataField>Quantity_SalesInvoiceLine</DataField>
+        </Field>
+        <Field Name="Quantity_SalesInvoiceLineFormat">
+          <DataField>Quantity_SalesInvoiceLineFormat</DataField>
+        </Field>
+        <Field Name="UnitofMeasure_SalesInvoiceLine">
+          <DataField>UnitofMeasure_SalesInvoiceLine</DataField>
+        </Field>
+        <Field Name="Description_SalesInvoiceLine">
+          <DataField>Description_SalesInvoiceLine</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>
