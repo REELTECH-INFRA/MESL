@@ -6,7 +6,7 @@
             "request": "launch",
             "type": "al",
             "environmentType": "Sandbox",
-            "environmentName": "Sandbox",
+            "environmentName": "API_SANDBOX",
             "startupObjectId": 22,
             "tenant": "af14e556-76d8-4e2c-bb92-2e592a68ff1f",
             "startupObjectType": "Page",
